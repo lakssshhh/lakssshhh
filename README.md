@@ -59,5 +59,3 @@ I'm open to internships, freelance work and full-time roles. Reach out if you'd 
 
 📫 **Email:** [devlaksh15@gmail.com](mailto:devlaksh15@gmail.com)
 💼 **LinkedIn:** [laksh-sharma](https://www.linkedin.com/in/laksh-sharma-411957278)
-
-<p align="center">⭐ If you like my work, consider giving a star to my repos!</p>
